@@ -1,0 +1,28 @@
+# What is C++ Programming?
+* C++ is a powerful, high-performance programming language developed by Bjarne Stroustrup as an extension of C. It is widely used for software development, game development, system programming, competitive programming, and performance-critical applications.
+
+# Why Learn C++?
+* Builds strong programming and problem-solving skills.
+* Introduces Object-Oriented Programming (OOP) concepts.
+* Helps understand memory management and system-level programming.
+* Widely used in competitive programming and software development.
+* Important for Data Structures and Algorithms.
+
+# What Do We Need to Use C++?
+* A code editor like Visual Studio Code or Code::Blocks.
+* A C++ compiler such as GCC (G++) or MinGW.
+* A computer with a terminal/command prompt.
+
+# How to Set Up C++?
+* Install a code editor.
+* Install a C++ compiler.
+* Create a `.cpp` file.
+* Write your code, compile it, and run the program.
+
+# What Can You Do with C++?
+* Build desktop software applications.
+* Develop games and game engines.
+* Create system and embedded applications.
+* Learn Data Structures and Algorithms.
+* Solve competitive programming problems.
+* Build high-performance software and start a career in software development.
